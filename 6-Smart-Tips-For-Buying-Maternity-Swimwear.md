@@ -1,4 +1,4 @@
-If you are going to be swimming or to the beach when you are pregnant, the one piece of clothing you will want is the maternity swimsuit. You may be able to wear your pre-pregnancy swimsuit for a while but after some months. It's just not going to fit right and you may look like some Hollywood movie start wearing a regular bikini because they are in denial that they are pregnant.
+![](https://www.theiconic.com.au/womens-clothing-swimwear/)If you are going to be swimming or to the beach when you are pregnant, the one piece of clothing you will want is the maternity swimsuit. You may be able to wear your pre-pregnancy swimsuit for a while but after some months. It's just not going to fit right and you may look like some Hollywood movie start wearing a regular bikini because they are in denial that they are pregnant.
 
 Here are six suggestions when buying a maternity swimwear.
 
