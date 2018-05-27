@@ -1,0 +1,19 @@
+If you are going to be swimming or to the beach when you are pregnant, the one piece of clothing you will want is the maternity swimsuit. You may be able to wear your pre-pregnancy swimsuit for a while but after some months. It's just not going to fit right and you may look like some Hollywood movie start wearing a regular bikini because they are in denial that they are pregnant.
+
+Here are six suggestions when buying a maternity swimwear.
+
+1) Find something that is extra stretchy especially in the stomach, chest and hips. Your chest size will increase so you will need the extra room. Make sure that you have enough support in the bust though. Prego Maternity Swimwear has suits with a high Lycra content which is what you need. Make sure you hand wash and never through in the dryer high Lycra clothes. It will destroy the Lycra and make the items look like they belong to your husband.
+
+2) Make sure your suits with adequate bust support if you are larger up top. Suits with wide shoulders straps and are adjustable are particularly helpful. The higher the swimsuit back or even with an added bra-like clip support in the back will help to support you more in the bust. if you are already big up top, your bust size is also likely to increase up a full cup size when you are pregnant. Maternity swimwear with a bit of padding in the cup will smooth out your shape and hide unwanted sights when it gets wet.
+
+3) If you are a bit hippier, try a bikini that ties on the side. This works well if you are different sizes on the top and the bottom.
+
+4) One-piece maternity swimwear is great if you are doing regular swimmer. By far, the most supportive and a great option for the pool, whether it is lap swimming or water exercise, is the Empire Tank by Prego Maternity. Remember that regular halter or tank style swimwear won't provide the necessary support for active motion.
+
+5) Remember to get some swimsuit accessories. Cover-ups are a great fashion item and something you will like to throw on when you get out of the pool or return from the beach. After you have your baby, you can even use the cover-up for a great piece of loungewear. Look for cover-ups by Maternal America or the up and coming ones by Prego Maternity. They often double as great maternity tunics. Also, think about board shorts that can be worn over bikini bottoms.
+
+6) Buy your maternity bathing suit early in your pregnancy. Make sure you order a little bigger than you need. It does not need to be so big that it falls off or sags in the water. You also need to make sure it has enough bust support so it should be a tight fit up top. You are most likely going to start filling in the extra space as your pregnancy progresses.
+
+Finally, be sure to try on any swimsuit before you go on holidays. Your body changes rapidly when you are pregnant so the suit that fit you months ago may not fit you in the present. It an awful way to ruin your vacation when you find out that the clothes you have brought along no longer fit.
+
+Make sure you allow plenty of time before the trip to make the actual purchase. Many brick and mortar stores don't carry a large selection of maternity swimwear wear and you may need to order on line. Also, there are few places that stock maternity swimwear (or any swimsuits, for that matter) year round. Ordering online will take at least a week to arrive without special shipping by Fed-Ex. Be sure to check the return policy before buying online. Many online stores do not accept back undergarments and consider bathing suits the same. Also, you may need to exchange to a different size or style and will need to allow for that time too.
